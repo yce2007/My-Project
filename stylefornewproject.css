@@ -1,0 +1,60 @@
+body {
+    padding: 30px;
+    margin: 0;
+    box-sizing: border-box;
+    background-image: url(img/IMG-20260104-WA0158.jpg);
+    color: white;
+    overflow: hidden;
+    
+}
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    background: blur url(10px);
+   
+}
+.form-container {
+border: 1px solid azure;
+display: flex;
+flex-direction: column;
+padding:30px;
+ gap: 0.7rem;
+  border-radius: 60px;
+ }
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+ }
+input{
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5px;
+    width: 260px;
+    border: azure ;
+    background-color: transparent;
+   
+}
+p{
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+
+.Register-btm  {
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    width: 260px;
+    display: flex;
+    flex-direction: column;   
+}
+.Register-btm :hover{
+    color: cadetblue;
+    text-decoration: none;
+}
